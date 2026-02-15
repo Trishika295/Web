@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff8f5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #f087c4;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #6a0572;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 25px;
+    color: #6a0572;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff69b4;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(to right, #ffe6f0, #f3e5f5);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #6a0572;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.hero button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    background-color: #ffb6c1;
+    color: #6a0572;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background-color: #ff69b4;
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background-color: #ffb6c1;
+    color: #6a0572;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ff69b4;
+    color: white;
+    transform: scale(1.05);
+}
+
+.section {
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.section h2 {
+    color: #6a0572;
+    font-size: 30px;
+}
+
+.collection-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    height: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.card h3 {
+    margin: 10px 0 0 0;
+    color: #6a0572;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e691d2;
+    color: #6a0572;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
